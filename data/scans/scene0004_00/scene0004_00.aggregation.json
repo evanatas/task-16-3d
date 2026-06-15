@@ -1,0 +1,47 @@
+{
+  "sceneId": "scene0004_00",
+  "segGroups": [
+    {
+      "objectId": 0,
+      "label": "cone",
+      "segments": [
+        1
+      ]
+    },
+    {
+      "objectId": 1,
+      "label": "barrel",
+      "segments": [
+        2
+      ]
+    },
+    {
+      "objectId": 2,
+      "label": "barrel",
+      "segments": [
+        3
+      ]
+    },
+    {
+      "objectId": 3,
+      "label": "cone",
+      "segments": [
+        4
+      ]
+    },
+    {
+      "objectId": 4,
+      "label": "box",
+      "segments": [
+        5
+      ]
+    },
+    {
+      "objectId": 5,
+      "label": "box",
+      "segments": [
+        6
+      ]
+    }
+  ]
+}

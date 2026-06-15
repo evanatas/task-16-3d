@@ -1,0 +1,61 @@
+{
+  "sceneId": "scene0003_00",
+  "segGroups": [
+    {
+      "objectId": 0,
+      "label": "ball",
+      "segments": [
+        1
+      ]
+    },
+    {
+      "objectId": 1,
+      "label": "cone",
+      "segments": [
+        2
+      ]
+    },
+    {
+      "objectId": 2,
+      "label": "barrel",
+      "segments": [
+        3
+      ]
+    },
+    {
+      "objectId": 3,
+      "label": "barrel",
+      "segments": [
+        4
+      ]
+    },
+    {
+      "objectId": 4,
+      "label": "box",
+      "segments": [
+        5
+      ]
+    },
+    {
+      "objectId": 5,
+      "label": "ball",
+      "segments": [
+        6
+      ]
+    },
+    {
+      "objectId": 6,
+      "label": "barrel",
+      "segments": [
+        7
+      ]
+    },
+    {
+      "objectId": 7,
+      "label": "cone",
+      "segments": [
+        8
+      ]
+    }
+  ]
+}

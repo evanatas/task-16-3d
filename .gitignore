@@ -1,0 +1,12 @@
+# окружение
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# системное
+.DS_Store
+.ipynb_checkpoints/
+
+# кэш Open3D
+open3d_data/
